@@ -103,6 +103,9 @@ namespace PatientAppointmentSystem
         static void ViewAppointments()
         {
             Console.Clear();
+            Console.WriteLine("Welcome to HCA Healthcare Patient Appointment System");
+            Console.WriteLine("Current date: " + DateTime.Today.ToLongDateString());
+            Console.WriteLine();
             Console.WriteLine("--- All Appointments ---");
 
             if (appointments.Count == 0)
